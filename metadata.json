@@ -1,18 +1,5 @@
 [
   {
-    "id": "9AGhB-841htDiyT9SPePXbFmQjXCVC_7",
-    "plugin": "Minimal",
-    "type": "theme",
-    "language": "zh-cn",
-    "version": "2.0.0",
-    "supported_versions": "8.1.7",
-    "title": "Minimal",
-    "description": "Minimal Localization & Tweaks",
-    "hash": "3b541e183b541e183b541e183b541e18",
-    "created_at": "2026-07-28T18:59:34.887Z",
-    "updated_at": "2026-07-28T18:59:34.887Z"
-  },
-  {
     "id": "LpHDovanaZNI4gf5oUdCGddh8Q7QqkeW",
     "plugin": "obsidian-minimal-settings",
     "type": "plugin",
