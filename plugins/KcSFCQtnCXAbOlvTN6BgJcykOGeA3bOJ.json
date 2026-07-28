@@ -1,0 +1,354 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "obsidian-style-settings",
+        "version": "1.0.0",
+        "title": "Style Settings",
+        "description": "Style Settings Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.0.9",
+        "author": "eondr"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "none",
+                    "target": "none"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "主题和插件作者配置的样式设置将在此显示。您也可以通过在金库中创建 CSS 代码片段来创建自己的配置。",
+                    "target": "主题和插件作者配置的样式设置将在此显示。您也可以通过在金库中创建 CSS 代码片段来创建自己的配置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "theme-light style-settings-ref",
+                    "target": "theme-light style-settings-ref"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "theme-dark style-settings-ref",
+                    "target": "theme-dark style-settings-ref"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "label",
+                    "target": "label"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "small",
+                    "target": "small"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "strong",
+                    "target": "strong"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "错误：未找到样式设置的语言环境",
+                    "target": "错误：未找到样式设置的语言环境"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "样式设置 | 渲染部分失败",
+                    "target": "样式设置 | 渲染部分失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "保存",
+                    "target": "保存"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "导入完整或部分配置。警告：这可能会覆盖现有设置",
+                    "target": "导入完整或部分配置。警告：这可能会覆盖现有设置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "导入样式设置",
+                    "target": "导入样式设置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "在此粘贴配置...",
+                    "target": "在此粘贴配置..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "搜索样式设置...",
+                    "target": "搜索样式设置..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "导入样式设置错误：配置为空",
+                    "target": "导入样式设置错误：配置为空"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "将所有设置重置为默认",
+                    "target": "将所有设置重置为默认"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "导出设置",
+                    "target": "导出设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "选择器",
+                    "target": "选择器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "显示样式设置视图",
+                    "target": "显示样式设置视图"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "样式设置",
+                    "target": "样式设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "复制到剪贴板",
+                    "target": "复制到剪贴板"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "下载",
+                    "target": "下载"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "导入配置时出错",
+                    "target": "导入配置时出错"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "从文件导入",
+                    "target": "从文件导入"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "默认（浅色）：",
+                    "target": "默认（浅色）："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "默认（深色）：",
+                    "target": "默认（深色）："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "未找到样式设置",
+                    "target": "未找到样式设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "点击此处查看详情和示例。",
+                    "target": "点击此处查看详情和示例。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "导入",
+                    "target": "导入"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "导出",
+                    "target": "导出"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setName(`导出设置： ${this.section}`)",
+                    "target": "setName(`导出设置： ${this.section}`)"
+                },
+                {
+                    "source": "setName(\"导入样式设置\")",
+                    "target": "setName(\"导入样式设置\")"
+                },
+                {
+                    "source": "setDesc(\"导入完整或部分配置。警告：这可能会覆盖现有设置\")",
+                    "target": "setDesc(\"导入完整或部分配置。警告：这可能会覆盖现有设置\")"
+                },
+                {
+                    "source": "setText(`导入样式设置出错： ${p}`)",
+                    "target": "setText(`导入样式设置出错： ${p}`)"
+                },
+                {
+                    "source": "setText(\"导入样式设置错误：配置为空\")",
+                    "target": "setText(\"导入样式设置错误：配置为空\")"
+                },
+                {
+                    "source": "setPlaceholder(\"在此粘贴配置...\")",
+                    "target": "setPlaceholder(\"在此粘贴配置...\")"
+                },
+                {
+                    "source": "setButtonText(\"保存\")",
+                    "target": "setButtonText(\"保存\")"
+                },
+                {
+                    "source": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认值\")}`)",
+                    "target": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认值\")}`)"
+                },
+                {
+                    "source": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认值，或值不是有效的颜色格式\")}`)",
+                    "target": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认值，或值不是有效的颜色格式\")}`)"
+                },
+                {
+                    "source": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认浅色值，或值不是有效的颜色格式\")}`)",
+                    "target": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认浅色值，或值不是有效的颜色格式\")}`)"
+                },
+                {
+                    "source": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认深色值，或值不是有效的颜色格式\")}`)",
+                    "target": "error(`${de(\"错误：\")} ${t} ${de(\"缺少默认深色值，或值不是有效的颜色格式\")}`)"
+                },
+                {
+                    "source": "setText(`${this.filterResultCount} 结果`)",
+                    "target": "setText(`${this.filterResultCount} 结果`)"
+                },
+                {
+                    "source": "setTooltip(\"将所有设置重置为默认\")",
+                    "target": "setTooltip(\"将所有设置重置为默认\")"
+                },
+                {
+                    "source": "setTooltip(\"导出设置\")",
+                    "target": "setTooltip(\"导出设置\")"
+                },
+                {
+                    "source": "appendText(\"主题和插件作者配置的样式设置将在此显示。您也可以通过在金库中创建 CSS 代码片段来创建自己的配置。\")",
+                    "target": "appendText(\"主题和插件作者配置的样式设置将在此显示。您也可以通过在金库中创建 CSS 代码片段来创建自己的配置。\")"
+                },
+                {
+                    "source": "setPlaceholder(\"搜索样式设置...\")",
+                    "target": "setPlaceholder(\"搜索样式设置...\")"
+                },
+                {
+                    "source": "error(\"样式设置 | 渲染部分失败\",p)}}}filter(){for(let t of this.settingsComponentTrees)t.filter(this.filterString)}clearFilter(){for(let t of this.settingsComponentTrees)t.clearFilter()}rerender(){this.cleanup(),this.display()}};var Oi=require(\"obsidian\")",
+                    "target": "error(\"样式设置 | 渲染部分失败\",p)}}}filter(){for(let t of this.settingsComponentTrees)t.filter(this.filterString)}clearFilter(){for(let t of this.settingsComponentTrees)t.clearFilter()}rerender(){this.cleanup(),this.display()}};var Oi=require(\"obsidian\")"
+                },
+                {
+                    "source": "name: \"+r)},E.autodetect.push({p:5,test:function(r){for(var s=[],o=arguments.length-1;o-->0;)s[o]=arguments[o+1];if(!s.length&&zs(r)===\"",
+                    "target": "name: \"+r)},E.autodetect.push({p:5,test:function(r){for(var s=[],o=arguments.length-1;o-->0;)s[o]=arguments[o+1];if(!s.length&&zs(r)===\""
+                },
+                {
+                    "source": "text:\"复制到剪贴板\"",
+                    "target": "text:\"复制到剪贴板\""
+                },
+                {
+                    "source": "text:\"下载\"",
+                    "target": "text:\"下载\""
+                },
+                {
+                    "source": "text:\"导入配置时出错\"",
+                    "target": "text:\"导入配置时出错\""
+                },
+                {
+                    "source": "text:\"从文件导入\"",
+                    "target": "text:\"从文件导入\""
+                },
+                {
+                    "source": "innerText=`\n\t\t\tbody.css-settings-manager {\n\t\t\t\t${n.reduce((i,l)=>i+`",
+                    "target": "innerText=`\n\t\t\tbody.css-settings-manager {\n\t\t\t\t${n.reduce((i,l)=>i+`"
+                },
+                {
+                    "source": "text:`${de(\"Default:\")} `",
+                    "target": "text:`${de(\"Default:\")} `"
+                },
+                {
+                    "source": "text:\"默认（浅色）：\"",
+                    "target": "text:\"默认（浅色）：\""
+                },
+                {
+                    "source": "text:\"默认（深色）：\"",
+                    "target": "text:\"默认（深色）：\""
+                },
+                {
+                    "source": "text:`错误： ${i.name}`",
+                    "target": "text:`错误： ${i.name}`"
+                },
+                {
+                    "source": "text:\"未找到样式设置\"",
+                    "target": "text:\"未找到样式设置\""
+                },
+                {
+                    "source": "text:\"点击此处查看详情和示例。\"",
+                    "target": "text:\"点击此处查看详情和示例。\""
+                },
+                {
+                    "source": "text:\"导入\"",
+                    "target": "text:\"导入\""
+                },
+                {
+                    "source": "text:\"导出\"",
+                    "target": "text:\"导出\""
+                },
+                {
+                    "source": "name:\"显示样式设置视图\"",
+                    "target": "name:\"显示样式设置视图\""
+                },
+                {
+                    "source": "name:\"样式设置\"",
+                    "target": "name:\"样式设置\""
+                },
+                {
+                    "source": "name:`切换 ${a.title}`",
+                    "target": "name:`切换 ${a.title}`"
+                }
+            ]
+        }
+    }
+}

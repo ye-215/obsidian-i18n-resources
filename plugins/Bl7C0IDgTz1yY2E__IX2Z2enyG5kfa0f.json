@@ -1,0 +1,750 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "typewriter-mode",
+        "version": "1.0.0",
+        "title": "[eondr][zh-cn] Typewriter Mode",
+        "description": "Typewriter Mode Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.5.1-beta.1",
+        "author": "eondr"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Underline",
+                    "target": "下划线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Box",
+                    "target": "框"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Dim everything",
+                    "target": "暗淡一切"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Dim all but the previously focused paragraph / sentence",
+                    "target": "仅暗淡之前聚焦的段落/句子"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Do not dim anything",
+                    "target": "不暗淡任何内容"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Sentences",
+                    "target": "句子"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Paragraphs",
+                    "target": "段落"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Desktop and tablet",
+                    "target": "桌面和平板"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Phone only",
+                    "target": "仅手机"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Tablet only",
+                    "target": "仅平板"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Mobile only (tablet and phone)",
+                    "target": "仅移动端（平板和手机)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Desktop only",
+                    "target": "仅桌面端"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "All platforms",
+                    "target": "所有平台"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Column",
+                    "target": "列"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "输入框"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "code",
+                    "target": "代码"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "按钮"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Configure",
+                    "target": "配置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The style of the current line highlight",
+                    "target": "当前行高亮样式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The thickness of the underline that highlights the current line",
+                    "target": "当前行下划线高亮粗细"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "How soon lines shall be faded out",
+                    "target": "设置行渐隐的时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "How to dim paragraphs / sentences in notes / editors that your cursor is not on (e.g. if you have multiple notes open in split panes)",
+                    "target": "如何变暗不在光标上的段落/句子（例如，如果您在分栏中打开了多个笔记）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Choose to dim unfocused paragraphs or sentences",
+                    "target": "选择变暗非聚焦的段落或句子"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The opacity of dimmed elements",
+                    "target": "变暗元素的透明度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Configure which files or folders the plugin is enabled or disabled in.",
+                    "target": "配置插件启用或禁用的文件或文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The amount of lines to always keep above and below the current line",
+                    "target": "始终保持在当前行上方和下方的行数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The maximum number of characters per line",
+                    "target": "每行的最大字符数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Positions the typewriter line at the specified percentage of the screen",
+                    "target": "将打字机行定位在屏幕指定百分比的指定位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Custom font size in points for writing focus mode (0 = use default font size)",
+                    "target": "写作聚焦模式的自定义字体大小（0 = 使用默认字体大小）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "The style of the vignette in writing focus mode",
+                    "target": "写作聚焦模式中画面的风格"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Not available if \"keep lines above and below\" is activated",
+                    "target": "如果启用“保持上下行”，则不可用"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Not available if typewriter scrolling is activated",
+                    "target": "如果启用打字机滚动，则不可用"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Current line highlight style",
+                    "target": "当前行高亮样式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Current line underline thickness",
+                    "target": "当前行下划线粗细"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Intensity of the fade lines gradient",
+                    "target": "淡入淡出线条渐变强度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Dimming behavior in unfocused notes",
+                    "target": "未聚焦笔记的暗淡行为"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Dim unfocused mode",
+                    "target": "暗淡未聚焦模式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Opacity of dimmed elements",
+                    "target": "暗淡元素的透明度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "File paths",
+                    "target": "文件路径"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Amount of lines above and below the current line",
+                    "target": "当前行上下行数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Maximum number of characters per line",
+                    "target": "每行最大字符数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Typewriter offset",
+                    "target": "打字机偏移量"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Writing focus font size",
+                    "target": "写作焦点字体大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Writing focus vignette style",
+                    "target": "写作焦点光晕样式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "File paths",
+                    "target": "文件路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The style of the current line highlight",
+                    "target": "当前行高亮样式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The thickness of the underline that highlights the current line",
+                    "target": "当前行下划线粗细"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "How soon lines shall be faded out",
+                    "target": "行淡出时间"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "How to dim paragraphs / sentences in notes / editors that your cursor is not on (e.g. if you have multiple notes open in split panes)",
+                    "target": "选择是否模糊未聚焦的段落或句子"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Choose to dim unfocused paragraphs or sentences",
+                    "target": "选择是否模糊未聚焦的段落或句子"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The opacity of dimmed elements",
+                    "target": "暗淡元素的透明度描述"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Configure which files or folders the plugin is enabled or disabled in.",
+                    "target": "配置插件启用或禁用的文件或文件夹。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The amount of lines to always keep above and below the current line",
+                    "target": "始终保持在当前行上方和下方的行数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The maximum number of characters per line",
+                    "target": "每行的最大字符数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Positions the typewriter line at the specified percentage of the screen",
+                    "target": "将打字机行定位在屏幕指定百分比的指定位置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Custom font size in points for writing focus mode (0 = use default font size)",
+                    "target": "写作焦点模式的自定义字体大小（0 = 使用默认字体大小）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The style of the vignette in writing focus mode",
+                    "target": "写作焦点模式的晕影样式。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Typewriter",
+                    "target": "打字机"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Keep lines above and below",
+                    "target": "保持上下行"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Highlight current line",
+                    "target": "突出显示当前行"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Limit line width",
+                    "target": "限制行宽"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Dimming",
+                    "target": "调暗"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Writing focus",
+                    "target": "书写焦点"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Hemingway mode",
+                    "target": "海明威模式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Restore cursor position",
+                    "target": "恢复光标位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Update notice and funding",
+                    "target": "更新通知和资金"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Not available if \"keep lines above and below\" is activated",
+                    "target": "如果已激活“保持上下行”则不可用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Not available if typewriter scrolling is activated",
+                    "target": "如果已激活打字机滚动则不可用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Current line highlight style",
+                    "target": "当前行高亮样式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Current line underline thickness",
+                    "target": "当前行下划线粗细"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Intensity of the fade lines gradient",
+                    "target": "渐变线条的强度"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Dimming behavior in unfocused notes",
+                    "target": "非焦点笔记的暗淡行为"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Dim unfocused mode",
+                    "target": "暗淡非焦点模式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Opacity of dimmed elements",
+                    "target": "暗淡元素的透明度"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "File paths",
+                    "target": "文件路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Amount of lines above and below the current line",
+                    "target": "当前行上下行数"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Maximum number of characters per line",
+                    "target": "每行最大字符数"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Typewriter offset",
+                    "target": "打字机偏移"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Writing focus font size",
+                    "target": "写作焦点字体大小"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Writing focus vignette style",
+                    "target": "写作焦点晕影样式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "placeholder",
+                    "source": "Type to search vault paths…",
+                    "target": "输入以搜索保险库路径…"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Fetching release notes...",
+                    "target": "获取版本说明..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "No paths configured.",
+                    "target": "未配置路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Remove",
+                    "target": "移除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "text",
+                    "target": "text"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "Highlight list parents",
+                    "source": "Highlight list parents",
+                    "target": "列表上级不淡化"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Highlight list parents",
+                    "target": "列表上级不淡化"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setName('Not available if \"keep lines above and below\" is activated')",
+                    "target": "setName('Not available if \"keep lines above and below\" is activated')"
+                },
+                {
+                    "source": "setName(\"Not available if typewriter scrolling is activated\")",
+                    "target": "setName(\"Not available if typewriter scrolling is activated\")"
+                },
+                {
+                    "source": "setName(`Current line highlight color in ${this.themeMode} themes`)",
+                    "target": "setName(`Current line highlight color in ${this.themeMode} themes`)"
+                },
+                {
+                    "source": "setDesc(`The color and opacity of the current line highlight in ${this.themeMode} themes`)",
+                    "target": "setDesc(`The color and opacity of the current line highlight in ${this.themeMode} themes`)"
+                },
+                {
+                    "source": "setName(\"Current line highlight style\")",
+                    "target": "setName(\"Current line highlight style\")"
+                },
+                {
+                    "source": "setDesc(\"The style of the current line highlight\")",
+                    "target": "setDesc(\"The style of the current line highlight\")"
+                },
+                {
+                    "source": "setName(\"Current line underline thickness\")",
+                    "target": "setName(\"Current line underline thickness\")"
+                },
+                {
+                    "source": "setDesc(\"The thickness of the underline that highlights the current line\")",
+                    "target": "setDesc(\"The thickness of the underline that highlights the current line\")"
+                },
+                {
+                    "source": "setName(\"Intensity of the fade lines gradient\")",
+                    "target": "setName(\"Intensity of the fade lines gradient\")"
+                },
+                {
+                    "source": "setDesc(\"How soon lines shall be faded out\")",
+                    "target": "setDesc(\"How soon lines shall be faded out\")"
+                },
+                {
+                    "source": "setName(\"Dimming behavior in unfocused notes\")",
+                    "target": "setName(\"Dimming behavior in unfocused notes\")"
+                },
+                {
+                    "source": "setDesc(\"How to dim paragraphs / sentences in notes / editors that your cursor is not on (e.g. if you have multiple notes open in split panes)\")",
+                    "target": "setDesc(\"How to dim paragraphs / sentences in notes / editors that your cursor is not on (e.g. if you have multiple notes open in split panes)\")"
+                },
+                {
+                    "source": "setName(\"Dim unfocused mode\")",
+                    "target": "setName(\"Dim unfocused mode\")"
+                },
+                {
+                    "source": "setDesc(\"Choose to dim unfocused paragraphs or sentences\")",
+                    "target": "setDesc(\"Choose to dim unfocused paragraphs or sentences\")"
+                },
+                {
+                    "source": "setName(\"Opacity of dimmed elements\")",
+                    "target": "setName(\"Opacity of dimmed elements\")"
+                },
+                {
+                    "source": "setDesc(\"The opacity of dimmed elements\")",
+                    "target": "setDesc(\"The opacity of dimmed elements\")"
+                },
+                {
+                    "source": "setTitle(\"File paths\")",
+                    "target": "setTitle(\"File paths\")"
+                },
+                {
+                    "source": "setName(\"File paths\")",
+                    "target": "setName(\"File paths\")"
+                },
+                {
+                    "source": "setDesc(\"Configure which files or folders the plugin is enabled or disabled in.\")",
+                    "target": "setDesc(\"Configure which files or folders the plugin is enabled or disabled in.\")"
+                },
+                {
+                    "source": "setName(\"Amount of lines above and below the current line\")",
+                    "target": "setName(\"Amount of lines above and below the current line\")"
+                },
+                {
+                    "source": "setDesc(\"The amount of lines to always keep above and below the current line\")",
+                    "target": "setDesc(\"The amount of lines to always keep above and below the current line\")"
+                },
+                {
+                    "source": "setName(\"Maximum number of characters per line\")",
+                    "target": "setName(\"Maximum number of characters per line\")"
+                },
+                {
+                    "source": "setDesc(\"The maximum number of characters per line\")",
+                    "target": "setDesc(\"The maximum number of characters per line\")"
+                },
+                {
+                    "source": "setName(\"Typewriter offset\")",
+                    "target": "setName(\"Typewriter offset\")"
+                },
+                {
+                    "source": "setDesc(\"Positions the typewriter line at the specified percentage of the screen\")",
+                    "target": "setDesc(\"Positions the typewriter line at the specified percentage of the screen\")"
+                },
+                {
+                    "source": "setName(\"Writing focus font size\")",
+                    "target": "setName(\"Writing focus font size\")"
+                },
+                {
+                    "source": "setDesc(\"Custom font size in points for writing focus mode (0 = use default font size)\")",
+                    "target": "setDesc(\"Custom font size in points for writing focus mode (0 = use default font size)\")"
+                },
+                {
+                    "source": "setName(\"Writing focus vignette style\")",
+                    "target": "setName(\"Writing focus vignette style\")"
+                },
+                {
+                    "source": "setDesc(\"The style of the vignette in writing focus mode\")",
+                    "target": "setDesc(\"The style of the vignette in writing focus mode\")"
+                },
+                {
+                    "source": "text: \"Fetching release notes...\"",
+                    "target": "text: \"Fetching release notes...\""
+                },
+                {
+                    "source": "name: 'Not available if \"keep lines above and below\" is activated'",
+                    "target": "name: 'Not available if \"keep lines above and below\" is activated'"
+                },
+                {
+                    "source": "name: \"Not available if typewriter scrolling is activated\"",
+                    "target": "name: \"Not available if typewriter scrolling is activated\""
+                },
+                {
+                    "source": "name: \"\"",
+                    "target": "name: \"\""
+                },
+                {
+                    "source": "name: `Move typewriter ${e}`",
+                    "target": "name: `Move typewriter ${e}`"
+                },
+                {
+                    "source": "name: `Toggle ${this.commandTitle}`",
+                    "target": "name: `Toggle ${this.commandTitle}`"
+                },
+                {
+                    "source": "name: `Enable ${this.commandTitle}`",
+                    "target": "name: `Enable ${this.commandTitle}`"
+                },
+                {
+                    "source": "name: `Disable ${this.commandTitle}`",
+                    "target": "name: `Disable ${this.commandTitle}`"
+                },
+                {
+                    "source": "name: `Current line highlight color in ${this.themeMode} themes`",
+                    "target": "name: `Current line highlight color in ${this.themeMode} themes`"
+                },
+                {
+                    "source": "name: \"Current line highlight style\"",
+                    "target": "name: \"Current line highlight style\""
+                },
+                {
+                    "source": "name: \"Current line underline thickness\"",
+                    "target": "name: \"Current line underline thickness\""
+                },
+                {
+                    "source": "name: \"Intensity of the fade lines gradient\"",
+                    "target": "name: \"Intensity of the fade lines gradient\""
+                },
+                {
+                    "source": "name: \"Dimming behavior in unfocused notes\"",
+                    "target": "name: \"Dimming behavior in unfocused notes\""
+                },
+                {
+                    "source": "name: \"Dim unfocused mode\"",
+                    "target": "name: \"Dim unfocused mode\""
+                },
+                {
+                    "source": "name: \"Opacity of dimmed elements\"",
+                    "target": "name: \"Opacity of dimmed elements\""
+                },
+                {
+                    "source": "text: \"No paths configured.\"",
+                    "target": "text: \"No paths configured.\""
+                },
+                {
+                    "source": "text: \"Remove\"",
+                    "target": "text: \"Remove\""
+                },
+                {
+                    "source": "name: \"File paths\"",
+                    "target": "name: \"File paths\""
+                },
+                {
+                    "source": "name: \"Amount of lines above and below the current line\"",
+                    "target": "name: \"Amount of lines above and below the current line\""
+                },
+                {
+                    "source": "name: \"Maximum number of characters per line\"",
+                    "target": "name: \"Maximum number of characters per line\""
+                },
+                {
+                    "source": "name: \"Typewriter offset\"",
+                    "target": "name: \"Typewriter offset\""
+                },
+                {
+                    "source": "name: \"Writing focus font size\"",
+                    "target": "name: \"Writing focus font size\""
+                },
+                {
+                    "source": "name: \"Writing focus vignette style\"",
+                    "target": "name: \"Writing focus vignette style\""
+                }
+            ]
+        }
+    }
+}
